@@ -71,6 +71,4 @@ The server runs at `http://localhost:3000`.
 
 This project uses a temporary in-memory JavaScript array. Student records reset when the server restarts.
 
-## Author
 
-CSEC-ASTU Bootcamp Student
